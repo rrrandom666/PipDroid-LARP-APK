@@ -58,7 +58,7 @@ edit, a map hint on a whole-file read, a session size counter on stop. → `.cla
 | Controllers, theming, encoder navigation, modes | `docs/architecture.md` |
 | Traps that cost a device run to find | `docs/pitfalls.md` |
 | Snapshot and extraction tooling, comment and test rules | `docs/refactoring.md` |
-| Wire protocol summary, firmware notes | `docs/ble.md` (authority: `PipBoy_BLE_Protocol_v0.2.md`) |
+| Wire protocol summary, firmware notes | `docs/ble.md` (authority: `PipBoy_BLE_Protocol_v0.3.md`) |
 | ESP32, Geiger mechanics, power, BOM, open questions | `docs/hardware.md` |
 | CSV workflow, perks in `Data.kt`, language switching, font | `docs/localization.md` |
 | Toolchain versions, LFS, dependencies, `dev-tools/` index | `docs/environment.md` |

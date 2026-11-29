@@ -1,6 +1,8 @@
 # Phone ↔ ESP32-S3 link
 
-`PipBoy_BLE_Protocol_v0.2.md` is the authority on commands and GPIO and is kept current; this file is
+`PipBoy_BLE_Protocol_v0.3.md` is the authority on commands (since 2026-11-29; v0.2 is superseded). Hardware and GPIO
+live in the case repo `../PipBoy3000` (`firmware_design.md`, `device_electronics_notes.md`); the sections below
+that describe v0.2 hardware (buttons, GPIO, USB Host) are outdated. This file is
 the overview. Live token lists extracted from the code are in `docs/map.md`.
 
 ## Option A: extend what already exists

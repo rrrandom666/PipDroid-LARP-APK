@@ -1,5 +1,10 @@
 # Hardware, periphery and game mechanics
 
+> **Outdated (2026-11-29).** The hardware authority is the case repo `../PipBoy3000`: LilyGO T7-S3, no buttons
+> (the encoder is the only control), power = the board's slide switch, holotape = microSD over SPI, one speaker
+> driven by the ESP. See its `firmware_design.md` and `device_electronics_notes.md`; the protocol is
+> `PipBoy_BLE_Protocol_v0.3.md`. The game-mechanics parts below (Geiger beacons, dose counter) still hold.
+
 The wire protocol is in [ble.md](ble.md); the authority on commands and GPIO is
 `PipBoy_BLE_Protocol_v0.2.md`. Build status and the full BOM table are in `PipBoy_Roadmap.md`.
 

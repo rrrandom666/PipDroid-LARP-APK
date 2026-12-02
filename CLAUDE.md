@@ -64,6 +64,7 @@ edit, a map hint on a whole-file read, a session size counter on stop. → `.cla
 | Toolchain versions, LFS, dependencies, `dev-tools/` index | `docs/environment.md` |
 | Fork permission and visual distance | `docs/legal.md` |
 | Handoff from the previous session | `docs/session-carry.md` |
+| Known bugs and weak spots to fix (audit 2026-12-02, IDs BLE-n, CORE-n, MAP-n, CLK-n, VOI-n, BLD-n) | `docs/audit-2026-12.md` |
 
 ## Traps, one line each
 
